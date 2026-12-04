@@ -1,15 +1,15 @@
-<APIProxy revision="8" name="apigee-migration-tailor-api-v15">
+<APIProxy revision="10" name="apigee-migration-tailor-api-v15">
     <DisplayName>tailor-api-v15</DisplayName>
     <Description>Simple pass-through proxy</Description>
-    <CreatedAt>1796402340676</CreatedAt>
-    <LastModifiedAt>1796402340676</LastModifiedAt>
+    <CreatedAt>1796410848484</CreatedAt>
+    <LastModifiedAt>1796410848484</LastModifiedAt>
     <BasePaths>/v15/tailor-api</BasePaths>
     <Policies>
-        <Policy>EV-Extract-Microservice-Config</Policy>
         <Policy>Flow-Callout-1</Policy>
         <Policy>KVM-Get-Microservice-Config</Policy>
-        <Policy>JS-AppConfig</Policy>
         <Policy>AM-Set-Target-URL</Policy>
+        <Policy>EV-Extract-Microservice-Config</Policy>
+        <Policy>JS-AppConfig</Policy>
     </Policies>
     <ProxyEndpoints>
         <ProxyEndpoint>default</ProxyEndpoint>

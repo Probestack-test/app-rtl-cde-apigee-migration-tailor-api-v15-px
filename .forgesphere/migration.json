@@ -1,1 +1,1 @@
-{"schemaVersion":1,"resourceType":"API_PROXY","name":"apigee-migration-tailor-api-v15","sourceRevision":"8","sourceSha256":"1d0cc391ac5324e58d0bb1df1a594986fdc0439af31d1c4202b06803106d297c","migrationItemId":"d1ab784e-58dc-4cfe-9a0a-9af56529f37b"}
+{"schemaVersion":1,"resourceType":"API_PROXY","name":"apigee-migration-tailor-api-v15","sourceRevision":"10","sourceSha256":"217e9a9350570d2956b4e9f916647d8cba65820af41da4546c804e8e60075193","migrationItemId":"db4ccc2b-1fa3-40e6-b303-6fd2c218f5fe"}
