@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations name="KVM-Get-Microservice-Config" mapIdentifier="client-target-kvm">
+    <DisplayName>KVM-Get-Microservice-Config</DisplayName>
+    <Get assignTo="backendConfig">
+        <Key>
+            <Parameter>apigee-migration-tailor-api-v15</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

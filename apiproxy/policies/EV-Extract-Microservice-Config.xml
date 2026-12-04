@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables name="EV-Extract-Microservice-Config">
+    <DisplayName>Extract Microservice Configuration</DisplayName>
+    <Source>backendConfig</Source>
+    <JSONPayload>
+        <Variable name="name">
+            <JSONPath>$.name</JSONPath>
+        </Variable>
+        <Variable name="friendlyname">
+            <JSONPath>$.friendlyname</JSONPath>
+        </Variable>
+        <Variable name="backendUrl">
+            <JSONPath>$.backendUrl</JSONPath>
+        </Variable>
+        <Variable name="quota">
+            <JSONPath>$.Quota</JSONPath>
+        </Variable>
+    </JSONPayload>
+    <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+</ExtractVariables>

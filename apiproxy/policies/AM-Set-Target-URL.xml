@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-Set-Target-URL">
+    <DisplayName>AM-Set-Target-URL</DisplayName>
+    <!-- <AssignVariable>
+        <Name>target.url</Name>
+        <Ref>backendUrl</Ref>
+    </AssignVariable> -->
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo type="request" createNew="false"/>
+</AssignMessage>

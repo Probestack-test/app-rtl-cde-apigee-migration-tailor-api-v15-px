@@ -1,0 +1,26 @@
+name: Apigee Platform CI
+
+on:
+  push:
+    branches:
+      - 'feature-khitish'
+
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    uses: ForgeCrux/pipeline-template/.github/workflows/apigee-reusable.yml@main
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      apigee_org: 'gen-ai-poc-onboarding'
+      apigee_env: 'dev'
+      deploy_proxy: 'apigee-migration-tailor-api-v15'
+      resourcetype: apis
+      branch_name: ${{ github.ref_name }}
+      cicd_config_id: '6ab7f14ac68b2d4717e94bf1'
+    secrets:
+      GH_TOKEN: ${{ secrets.GH_TOKEN }}
+      APP_ID: ${{ secrets.APP_ID }}
+      APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
